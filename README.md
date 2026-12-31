@@ -1,1 +1,21 @@
-# CodeAlpa-Docker-project
+# CodeAlpha Task 4 - Web Server using Docker
+
+## About
+In this task, I learned Docker containerization basics and deployed a web server inside a Docker container using Nginx.
+
+## What I Did
+- Created my own web page (index.html)
+- Created a Dockerfile to build the image
+- Built the Docker image
+- Ran the container and opened the website in the browser
+- Checked the running container
+
+## Files
+- index.html : My web page
+- Dockerfile : Builds the Docker image
+
+## How to Run
+docker build -t monika-docker .
+docker run -d -p 8080:80 monika-docker
+
+Then open http://localhost:8080 in the browser.
