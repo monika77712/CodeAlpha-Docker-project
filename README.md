@@ -19,3 +19,7 @@ docker build -t monika-docker .
 docker run -d -p 8080:80 monika-docker
 
 Then open http://localhost:8080 in the browser.
+
+
+Docker Running
+<img width="1833" height="991" alt="image" src="https://github.com/user-attachments/assets/18105eb5-f628-4e07-8f4a-4088156a48b8" />
