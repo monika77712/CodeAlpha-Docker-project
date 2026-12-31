@@ -23,3 +23,6 @@ Then open http://localhost:8080 in the browser.
 
 Docker Running
 <img width="1833" height="991" alt="image" src="https://github.com/user-attachments/assets/18105eb5-f628-4e07-8f4a-4088156a48b8" />
+
+website screenshot
+<img width="1411" height="892" alt="image" src="https://github.com/user-attachments/assets/77b5c31a-7abe-4309-b0a5-3d06d17086bd" />
